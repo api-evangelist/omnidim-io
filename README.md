@@ -1,4 +1,4 @@
-# omnidim-io
+# OmniDimension
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-omnidim-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://omnidim.io/
+OmniDimension is a no‑code platform for building 24/7 AI voice agents. It lets users configure agents in plain text, attach phone numbers in 70+ countries, and deploy to phone, web widgets, or WhatsApp. The service offers 1000+ voices across 90+ languages with sub‑400 ms latency, targeting enterprises and developers seeking conversational AI solutions.
+
+**Areas:** AI · Voice · No-code · Conversational AI · Platform
+
+## OmniDimension on APIs.io
+
+Everything profiled for OmniDimension is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/omnidim-io/](https://apis.io/providers/omnidim-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (25)
+
+- [OmniDimension Account API](https://apis.io/apis/omnidim-io/omnidim-io-account-api/) — Read your own account: wallet balance, the rates it is spent at, the minutes it buys, your plan, and your concurrency headroom.
+- [OmniDimension Agents API](https://apis.io/apis/omnidim-io/omnidim-io-agents-api/) — Create, retrieve, update, and delete AI voice agents. Configure transcriber, model, voice, integrations, and post-call actions.
+- [OmniDimension Asterisk SIP Bridge V1.1.0 API](https://apis.io/apis/omnidim-io/omnidim-io-asterisk-sip-bridge-v1-1-0-api/) — The Asterisk SIP Bridge V1.1.0 API from OmniDimension — 1 operation(s) for asterisk sip bridge v1.1.0.
+- [OmniDimension Bulk calls API](https://apis.io/apis/omnidim-io/omnidim-io-bulk-calls-api/) — Run outbound campaigns against a contact list. Schedule, retry, pause, resume, and monitor live status.
+- [OmniDimension Calls API](https://apis.io/apis/omnidim-io/omnidim-io-calls-api/) — The Calls API from OmniDimension — 5 operation(s) for calls.
+- [OmniDimension Carriers API](https://apis.io/apis/omnidim-io/omnidim-io-carriers-api/) — The Carriers API from OmniDimension — 2 operation(s) for carriers.
+- [OmniDimension Health API](https://apis.io/apis/omnidim-io/omnidim-io-health-api/) — The Health API from OmniDimension — 1 operation(s) for health.
+- [OmniDimension Info API](https://apis.io/apis/omnidim-io/omnidim-io-info-api/) — The Info API from OmniDimension — 1 operation(s) for info.
+- [OmniDimension Integrations API](https://apis.io/apis/omnidim-io/omnidim-io-integrations-api/) — The accounts and tools connected to your workspace. Find an integration's id here to use it in a post-call action. Create a custom API or Cal.com…
+- [OmniDimension Knowledge base API](https://apis.io/apis/omnidim-io/omnidim-io-knowledge-base-api/) — Upload, manage, and attach PDF documents to agents.
+- [OmniDimension Monitoring API](https://apis.io/apis/omnidim-io/omnidim-io-monitoring-api/) — The Monitoring API from OmniDimension — 3 operation(s) for monitoring.
+- [OmniDimension Phone numbers API](https://apis.io/apis/omnidim-io/omnidim-io-phone-numbers-api/) — Search and buy phone numbers, release them, attach and detach them from agents, and import numbers you already own from Twilio, Exotel, or your own SIP trunk.
+- [OmniDimension Pjsip API](https://apis.io/apis/omnidim-io/omnidim-io-pjsip-api/) — The Pjsip API from OmniDimension — 1 operation(s) for pjsip.
+- [OmniDimension Providers API](https://apis.io/apis/omnidim-io/omnidim-io-providers-api/) — Discover available LLM, voice, STT, and TTS providers, with advanced filtering for ElevenLabs voices.
+- [OmniDimension Reseller clients API](https://apis.io/apis/omnidim-io/omnidim-io-reseller-clients-api/) — Create and manage your client accounts: onboard them, control what they can do, block or restore them, release them, issue their API keys, and set their…
+- [OmniDimension Reseller credits API](https://apis.io/apis/omnidim-io/omnidim-io-reseller-credits-api/) — Fund your clients with credits at a rate you set, take unused minutes back, and read every move. Reseller accounts only.
+- [OmniDimension Reseller identity API](https://apis.io/apis/omnidim-io/omnidim-io-reseller-identity-api/) — Set the brand your clients see on their email and hear on the verification call, and send through your own SMTP. Reseller accounts only.
+- [OmniDimension Reseller usage API](https://apis.io/apis/omnidim-io/omnidim-io-reseller-usage-api/) — Read what your clients used and spent, what you earned on them, and how long your balance and theirs will last. The same figures as the Analytics page in…
+- [OmniDimension Reseller verification API](https://apis.io/apis/omnidim-io/omnidim-io-reseller-verification-api/) — Verify a client's identity, carrier by carrier, so it can buy a phone number where the region requires it. Reseller accounts only.
+- [OmniDimension Sessions API](https://apis.io/apis/omnidim-io/omnidim-io-sessions-api/) — Create short-lived Sessions for web calls: your server trades its API key for a per-conversation token and a ready-to-use WebSocket URL, so your client can…
+- [OmniDimension Simulation API](https://apis.io/apis/omnidim-io/omnidim-io-simulation-api/) — Run automated agent test simulations with scenarios and quick-test workflows.
+- [OmniDimension Sip Trunks API](https://apis.io/apis/omnidim-io/omnidim-io-sip-trunks-api/) — The Sip Trunks API from OmniDimension — 3 operation(s) for sip trunks.
+- [OmniDimension Voice cloning API](https://apis.io/apis/omnidim-io/omnidim-io-voice-cloning-api/) — Clone a voice from an audio sample and use it in your agents. Creation is asynchronous: the create call returns at once, then you poll the status until the…
+- [OmniDimension Workflows API](https://apis.io/apis/omnidim-io/omnidim-io-workflows-api/) — Build and run workflows over the API: find node types, create a workflow, edit its draft, test it, publish it and turn it on or off. Edits change the draft…
+- [OmniDimension Whats App API](https://apis.io/apis/omnidim-io/omnidim-io-whats-app-api/) — Send and receive WhatsApp messages, manage templates and opt-outs, hand a conversation to a person, and run broadcasts. WhatsApp must be set up on a number…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [OmniDimension Agentic Access](https://apis.io/agentic-access/omnidim-io/omnidim-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Omnidim Io Context](https://apis.io/jsonld/omnidim-io/omnidim-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OmniDimension API Rules](https://apis.io/rules/omnidim-io/omnidim-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [OmniDimension Authentication](https://apis.io/security/omnidim-io/omnidim-io-authentication/)
+- [OmniDimension Domain Security](https://apis.io/security/omnidim-io/omnidim-io-domain-security/)
+- [OmniDimension Vulnerability Disclosure](https://apis.io/security/omnidim-io/omnidim-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [OmniDimension Plans Pricing](https://apis.io/plans/omnidim-io/omnidim-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [OmniDimension Rate Limits](https://apis.io/rate-limits/omnidim-io/omnidim-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://omnidim.io/)
+- [Documentation](https://docs.omnidim.io)
+- [Getting started](https://docs.omnidim.io/docs/get-started/quickstart)
+- [API reference](https://docs.omnidim.io/docs/api-reference)
+- [Pricing](https://omnidim.io/pricing)
+- [Changelog](https://docs.omnidim.io/docs/changelog)
+- [Blog](https://omnidim.io/blogs)
+- [Privacy policy](https://omnidim.io/privacy-policy)
+- [GitHub](https://github.com/Omnidim)
+- [Status](https://status.omnidim.io)
+
+## API Evangelist rating
+
+**Kin Score 65.8** — strong · rubric 0.28.0 · scored 2026-11-19
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 53.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 67.1 |
+| Developer ergonomics | 66.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 28.2** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/omnidim-io/](https://apis.io/providers/omnidim-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for OmniDimension: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/omnidim-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
